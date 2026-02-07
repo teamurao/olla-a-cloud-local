@@ -1,0 +1,11 @@
+{
+  "provider": "local",
+  "local": {
+    "model": "deepseek-r1:1.5b",
+    "base_url": "http://localhost:11434"
+  },
+  "cloud": {
+    "model": "kimi-k2.5:cloud"
+  },
+  "request_timeout_seconds": 60
+}
